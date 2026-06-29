@@ -1,0 +1,6 @@
+{
+  "name": "Kantiku",
+  "description": "Aplikasi kantin digital modern untuk kepoin dan pesan menu ter-hits secara praktis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
